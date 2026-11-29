@@ -6,6 +6,12 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-11-29 13:01 JST — 1 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+
+コミット: [`4452107`](https://github.com/TanukiMa/g-i-t/commit/4452107c8c1c1e0a90b1f8c58577e59552438b2e)
+
 ## 2026-11-28 23:36 JST — 1 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
