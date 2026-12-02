@@ -6,6 +6,22 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-12-03 03:37 JST — 11 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=3](https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=3)
+- [https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=4](https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=4)
+- [https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html)
+- [https://www.jsaweb.jp/](https://www.jsaweb.jp/)
+- [https://www.jssoc.or.jp/](https://www.jssoc.or.jp/)
+- [https://www.mhlw.go.jp/index.html](https://www.mhlw.go.jp/index.html)
+- [https://www.mhlw.go.jp/stf/new-info/](https://www.mhlw.go.jp/stf/new-info/)
+- [https://www.mhlw.go.jp/stf/newpage_67729.html](https://www.mhlw.go.jp/stf/newpage_67729.html)
+- [https://www.pmda.go.jp/](https://www.pmda.go.jp/)
+- [https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html](https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html)
+
+コミット: [`233e2aa`](https://github.com/TanukiMa/g-i-t/commit/233e2aaa96eac6fa102f0e98c023446d7a1c4baf)
+
 ## 2026-12-01 21:24 JST — 15 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
