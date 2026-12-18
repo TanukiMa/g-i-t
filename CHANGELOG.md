@@ -6,6 +6,17 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-12-18 17:56 JST — 6 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=3](https://www.chemotherapy.or.jp/modules/newslist/index.php?content_id=3)
+- [https://www.mhlw.go.jp/index.html](https://www.mhlw.go.jp/index.html)
+- [https://www.mhlw.go.jp/stf/new-info/](https://www.mhlw.go.jp/stf/new-info/)
+- [https://www.pmda.go.jp/](https://www.pmda.go.jp/)
+- [https://www.pmda.go.jp/safety/info-services/ivd/0008.html](https://www.pmda.go.jp/safety/info-services/ivd/0008.html)
+
+コミット: [`e79a01a`](https://github.com/TanukiMa/g-i-t/commit/e79a01a9631c58d2dbd530f14494f865903d2634)
+
 ## 2026-12-18 11:49 JST — 9 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
