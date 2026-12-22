@@ -6,6 +6,20 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-12-22 13:26 JST — 9 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html)
+- [https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html)
+- [https://www.mhlw.go.jp/index.html](https://www.mhlw.go.jp/index.html)
+- [https://www.mhlw.go.jp/stf/new-info/](https://www.mhlw.go.jp/stf/new-info/)
+- [https://www.mhlw.go.jp/stf/newpage_67729.html](https://www.mhlw.go.jp/stf/newpage_67729.html)
+- [https://www.naika.or.jp/](https://www.naika.or.jp/)
+- [https://www.pmda.go.jp/](https://www.pmda.go.jp/)
+- [https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html](https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html)
+
+コミット: [`6b09134`](https://github.com/TanukiMa/g-i-t/commit/6b09134284380a73a6f176a2cd48e9d93d7f1a48)
+
 ## 2026-12-22 04:34 JST — 3 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
