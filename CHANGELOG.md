@@ -6,6 +6,12 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-12-27 11:57 JST — 1 件のサイトが変更
+
+- [https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html](https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html)
+
+コミット: [`da22f64`](https://github.com/TanukiMa/g-i-t/commit/da22f647a4be99a64cb727b048a0b2b675c9323f)
+
 ## 2026-12-26 19:41 JST — 2 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
