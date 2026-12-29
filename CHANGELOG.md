@@ -6,6 +6,13 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2026-12-29 23:03 JST — 2 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.jssoc.or.jp/](https://www.jssoc.or.jp/)
+
+コミット: [`9f1c944`](https://github.com/TanukiMa/g-i-t/commit/9f1c944dba72b8743d0b223e9271c07d74d56b07)
+
 ## 2026-12-29 14:01 JST — 5 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
