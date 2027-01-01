@@ -6,6 +6,13 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2027-01-01 22:17 JST — 2 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.jssoc.or.jp/](https://www.jssoc.or.jp/)
+
+コミット: [`c0272de`](https://github.com/TanukiMa/g-i-t/commit/c0272dea868f59e4e40e31dfebfaf0ecc1483ae3)
+
 ## 2027-01-01 13:09 JST — 5 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
