@@ -6,6 +6,13 @@
 -->
 
 <!-- ENTRIES:START -->
+## 2027-01-02 19:56 JST — 2 件のサイトが変更
+
+- [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
+- [https://www.pmda.go.jp/](https://www.pmda.go.jp/)
+
+コミット: [`a4cdd1a`](https://github.com/TanukiMa/g-i-t/commit/a4cdd1aee406f43194bdbfd9ee57d5f7c713b1e6)
+
 ## 2027-01-02 12:46 JST — 3 件のサイトが変更
 
 - [https://gemmed.ghc-j.com/](https://gemmed.ghc-j.com/)
